@@ -1,0 +1,9 @@
+# Add your other ignored files here...
+__pycache__/
+*.pyc
+venv/
+*.csv
+
+# Specifically ignore the large dataset file
+training.1600000.processed.noemoticon.csv
+Dataset/
