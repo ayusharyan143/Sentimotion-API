@@ -27,6 +27,20 @@ This project takes a raw dataset, trains a machine learning model for sentiment 
 
 ---
 
+## ScreenShots
+
+<img width="1915" height="752" alt="image" src="https://github.com/user-attachments/assets/28983118-4dba-431d-a6ef-56dd96f99b49" />
+
+<img width="1838" height="622" alt="image" src="https://github.com/user-attachments/assets/4af44844-8e69-4730-ae7a-56d5191cccaf" />
+
+<img width="1807" height="751" alt="image" src="https://github.com/user-attachments/assets/6e4226f0-b647-42aa-bd7c-80ba9a3334d7" />
+
+<img width="1789" height="803" alt="image" src="https://github.com/user-attachments/assets/d2c6dac3-4957-481a-b59d-29159c0d5392" />
+
+<img width="1836" height="711" alt="image" src="https://github.com/user-attachments/assets/4c331638-8939-4ae1-b049-0a295f742e71" />
+
+
+
 ## Project Architecture
 
 #### Application Flow
